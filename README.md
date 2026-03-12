@@ -43,13 +43,13 @@ and you will now have the option to install add on from file
 
 ## Userscript
 
-You have to have extention such as tampermonkey installed
+You have to have extention such as violentmonkey installed
 
 Copy the following link
 
     https://raw.githubusercontent.com/lkro13/msu_eklas_fix/refs/heads/main/userscript.js
 
-and open tampermonkey dashboard > settings > install from url
+and open violentmonkey > settings > + > install from url > paste the url
 
 ## Custom / unpack addon
 
