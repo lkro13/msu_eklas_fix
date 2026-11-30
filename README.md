@@ -3,6 +3,11 @@ fixing the stupid problem with eklas attendance
 
 Look at [installation](#installation) for your specific browser
 
+## edit 30/11/2026
+
+I forgot about Firefox now support some desktop extension on mobile including violent monkey so uhm yeah. follow the the same instructions for userscripts
+
+
 ## Edit 21/05/2025
 Since edge on mobile support extensions now I have added a userscript version (see [userscript section](#userscript) below)
 
