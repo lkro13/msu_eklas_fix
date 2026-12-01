@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Eklas survey filler
 // @namespace    https://github.com/lkro13
-// @version      1.1
+// @version      1.2
 // @description  Automatically fill out survey! Only tested with course evaluation
 // @author       lkro13
 // @match        https://eklas.msu.edu.my/app/mycampus/survey/keyin_run_survey_be_STUDENT.php*
@@ -110,7 +110,9 @@
     s.textContent=`
   function openAll() {
     var ce = course_evaluation.getElementsByTagName('img')
-    alert("This will open multiple popup, allow it to open all")
+    var con = confirm("This will open multiple popup, allow it first before running. Select cancel to request permission, ok to procceed")
+
+    if(con){
     localStorage.setItem("automated","true")
     for(var i = 0; i < ce.length; i++){
       ce[i].click()
@@ -121,6 +123,16 @@
 		    localStorage.removeItem("automated")
       }
 	  }, 1000);
+  }else{
+    allowPopup()
+  }
+  }
+
+  function allowPopup(){
+    alert("this will open 3 blank pages, your browser will ask you for permission. Allow the popup and close the tabs")
+    for(var i = 0; i < 3; i++){
+      window.open("",i);
+    }
   }
 
   var injectCounter = 0
